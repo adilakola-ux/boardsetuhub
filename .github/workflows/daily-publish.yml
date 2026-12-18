@@ -1,0 +1,49 @@
+name: Daily Auto-Publish to Blogger
+
+on:
+  schedule:
+    # 09:00 AM IST (03:30 UTC) and 06:00 PM IST (12:30 UTC) — 2 SEO posts/day
+    - cron: '30 3 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Number of queued posts to publish now'
+        required: false
+        default: '1'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip requests
+
+      - name: Publish next queued post to BoardSetuHub
+        env:
+          BLOGGER_BLOG_ID: '5973367647348195873'
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python scripts/publish_next_post.py --count "${{ github.event.inputs.count || '1' }}"
+
+      - name: Commit updated queue state
+        run: |
+          git config user.name "BoardSetuHub Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/publish-queue.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: mark auto-published post in publish-queue.json"
+            git push
+          fi

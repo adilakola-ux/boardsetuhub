@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BoardSetuHub — Local Theme Preview</title>
+  <style>
+    :root {
+      --bs-bg: #F8FAFC; --bs-surface: #FFFFFF; --bs-surface-alt: #F1F5F9;
+      --bs-text: #0F172A; --bs-muted: #475569; --bs-border: #E2E8F0;
+      --bs-navy: #1E3A8A; --bs-gold: #F59E0B;
+      --bs-gold-soft: #FEF3C7; --bs-blue-soft: #DBEAFE; --bs-green-soft: #DCFCE7;
+    }
+    html[data-theme="dark"] {
+      --bs-bg: #0B1120; --bs-surface: #111827; --bs-surface-alt: #1E293B;
+      --bs-text: #F8FAFC; --bs-muted: #94A3B8; --bs-border: #334155;
+      --bs-gold-soft: rgba(245, 158, 11, 0.16); --bs-blue-soft: rgba(59, 130, 246, 0.16); --bs-green-soft: rgba(34, 197, 94, 0.16);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bs-bg); color: var(--bs-text); line-height: 1.65; }
+    .bs-wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+    .bs-header { position: sticky; top: 0; z-index: 90; background: var(--bs-surface); border-bottom: 1px solid var(--bs-border); padding: 10px 0; }
+    .bs-nav-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .bs-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; color: var(--bs-text); text-decoration: none; }
+    .bs-hero { margin: 18px 0 22px; padding: 26px 22px; border-radius: 18px; background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%); color: #fff; }
+    .bs-post-card { background: var(--bs-surface); border: 1px solid var(--bs-border); border-radius: 14px; padding: 20px 22px; margin-bottom: 18px; }
+    .bs-note-box { background: var(--bs-surface-alt); border-left: 4px solid var(--bs-navy); padding: 14px 16px; border-radius: 10px; margin: 14px 0; }
+    .bs-formula-box { background: var(--bs-gold-soft); border-left: 4px solid var(--bs-gold); padding: 14px 16px; border-radius: 10px; margin: 14px 0; }
+    .bs-tip-box { background: var(--bs-green-soft); border-left: 4px solid #16A34A; padding: 14px 16px; border-radius: 10px; margin: 14px 0; }
+    .bs-drive-card { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; background: var(--bs-surface-alt); border: 1px solid var(--bs-border); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+    .bs-drive-info { display: flex; align-items: center; gap: 12px; }
+    .bs-drive-info h4 { margin: 0 0 2px; }
+    .bs-drive-info p { margin: 0; font-size: 0.85rem; color: var(--bs-muted); }
+    .bs-badge { padding: 6px 10px; border-radius: 8px; background: #1E3A8A; color: #fff; font-weight: 800; font-size: 0.78rem; }
+    .bs-drive-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .bs-btn { display: inline-flex; padding: 8px 14px; border-radius: 8px; font-size: 0.86rem; font-weight: 700; cursor: pointer; border: 1px solid transparent; text-decoration: none; }
+    .bs-btn-primary { background: #1E3A8A; color: #fff; }
+    .bs-btn-gold { background: var(--bs-gold); color: #0F172A; }
+    .bs-btn-outline { background: var(--bs-surface); color: var(--bs-text); border-color: var(--bs-border); }
+    .bs-btn-ghost { background: transparent; color: var(--bs-muted); }
+    .bs-modal { display: none; position: fixed; inset: 0; z-index: 9999; }
+    .bs-modal.is-open { display: block; }
+    .bs-modal-backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.72); }
+    .bs-modal-dialog { position: relative; z-index: 2; width: min(940px, 94vw); height: 86vh; margin: 6vh auto; background: var(--bs-surface); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .bs-modal-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--bs-border); }
+    #bs-modal-frame { flex: 1; width: 100%; border: 0; }
+  </style>
+</head>
+<body>
+  <header class="bs-header">
+    <div class="bs-wrap bs-nav-row">
+      <a class="bs-brand notranslate" href="#">
+        <img src="../assets/branding/boardsetuhub-icon.jpg" alt="BoardSetuHub" width="36" height="36" style="border-radius:8px;" />
+        <span>BoardSetu<span style="color:#F59E0B;">Hub</span></span>
+      </a>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <div id="bs_google_translate"></div>
+        <button type="button" class="bs-btn bs-btn-outline" onclick="var r=document.documentElement; if(r.getAttribute('data-theme')==='dark'){r.removeAttribute('data-theme');}else{r.setAttribute('data-theme','dark');}">Toggle Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="bs-wrap">
+    <section class="bs-hero">
+      <h1 style="margin:0 0 8px;">Class 10 &amp; 12 Board Prep — Maharashtra Board &amp; CBSE</h1>
+      <p style="margin:0;color:#E2E8F0;">Local interactive preview of Easy Notes, Google Translate multi-medium bar, and Google Drive PDF Preview/Download cards.</p>
+    </section>
+
+    <article class="bs-post-card">
+      <h2>Maharashtra SSC Class 10 Science Part 1: Gravitation Easy Notes</h2>
+      <div class="bs-note-box">
+        <p style="margin:0;"><strong>Board:</strong> <span class="notranslate">Maharashtra State Board (SSC)</span> &bull; <strong>Class:</strong> <span class="notranslate">10th</span></p>
+      </div>
+      <ul>
+        <li>Every object in the universe attracts every other object with gravitational force.</li>
+        <li>Earth pulls objects toward its center due to gravity.</li>
+      </ul>
+      <div class="bs-formula-box">
+        <strong>Formula:</strong> <span class="notranslate">F = G &middot; (m<sub>1</sub> &middot; m<sub>2</sub>) / d<sup>2</sup></span>
+      </div>
+      <div class="bs-drive-card"
+           data-badge="BRANDING TEST"
+           data-title="BoardSetuHub Official Banner (Live Drive Test)"
+           data-meta="Public Drive Link Test • Click Read Online or Download"
+           data-drive-url="https://drive.google.com/file/d/1Rwf3Nf1QquYidLICFQYwnLyAVsmOnKsT/view">
+      </div>
+    </article>
+
+    <article class="bs-post-card">
+      <h2>Phase 2 AI Female Voice Preview (edge-tts)</h2>
+      <p>Listen to both soft female voice samples below:</p>
+      <p><strong>1. Hindi/Hinglish (SwaraNeural):</strong><br/>
+        <audio controls src="../assets/audio-samples/sample_hinglish_swara.mp3"></audio>
+      </p>
+      <p><strong>2. Indian English (NeerjaNeural):</strong><br/>
+        <audio controls src="../assets/audio-samples/sample_english_neerja.mp3"></audio>
+      </p>
+    </article>
+  </main>
+
+  <script src="../assets/js/drive-helper.js"></script>
+  <script src="../assets/js/translate-setup.js"></script>
+</body>
+</html>

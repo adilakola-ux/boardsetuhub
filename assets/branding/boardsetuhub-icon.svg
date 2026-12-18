@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <!-- Subtle bridge arch -->
+  <path d="M 76 332 Q 256 170 436 332" fill="none" stroke="url(#goldGrad)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Bridge pillars -->
+  <line x1="156" y1="268" x2="156" y2="352" stroke="#93C5FD" stroke-width="14" stroke-linecap="round"/>
+  <line x1="356" y1="268" x2="356" y2="352" stroke="#93C5FD" stroke-width="14" stroke-linecap="round"/>
+  <!-- Open book base -->
+  <path d="M 106 346 Q 181 322 256 356 Q 331 322 406 346 L 406 394 Q 331 372 256 404 Q 181 372 106 394 Z" fill="#FFFFFF"/>
+  <line x1="256" y1="356" x2="256" y2="404" stroke="#1E3A8A" stroke-width="6"/>
+  <!-- Knowledge spark star -->
+  <path d="M 256 112 L 270 152 L 310 166 L 270 180 L 256 220 L 242 180 L 202 166 L 242 152 Z" fill="url(#goldGrad)"/>
+</svg>

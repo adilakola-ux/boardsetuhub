@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' expr:dir='data:blog.languageDirection' lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <b:if cond='data:view.isHomepage'>
+    <title>BoardSetuHub &#8212; Maharashtra Board &amp; CBSE Class 10 &amp; 12 Notes, PYQs &amp; Books</title>
+  <b:else/>
+    <title><data:view.title.escaped/> | BoardSetuHub</title>
+  </b:if>
+  <b:include data='blog' name='all-head-content'/>
+  <link expr:href='data:blog.canonicalUrl' rel='canonical'/>
+  <b:if cond='data:view.description'>
+    <meta expr:content='data:view.description.escaped' name='description'/>
+    <meta expr:content='data:view.description.escaped' property='og:description'/>
+  <b:else/>
+    <meta content='BoardSetuHub provides free easy study notes, solved Previous Year Question Papers (PYQs), and official textbooks for Maharashtra State Board (SSC Class 10, HSC Class 12) and CBSE with multi-language translation.' name='description'/>
+    <meta content='BoardSetuHub provides free easy study notes, solved Previous Year Question Papers (PYQs), and official textbooks for Maharashtra State Board (SSC Class 10, HSC Class 12) and CBSE with multi-language translation.' property='og:description'/>
+  </b:if>
+  <meta content='BoardSetuHub' property='og:site_name'/>
+  <meta expr:content='data:view.title.escaped' property='og:title'/>
+  <meta expr:content='data:blog.canonicalUrl' property='og:url'/>
+  <meta content='website' property='og:type'/>
+  <meta content='summary_large_image' name='twitter:card'/>
+  <meta content='index, follow, max-image-preview:large' name='robots'/>
+  <script type='application/ld+json'>
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "BoardSetuHub",
+      "url": "https://boardsetuhub.blogspot.com/",
+      "description": "Free Class 10 and Class 12 study notes, solved previous year question papers (PYQs), and textbooks for Maharashtra State Board and CBSE.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://boardsetuhub.blogspot.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
+
+  <b:skin><![CDATA[
+    :root {
+      --bs-bg: #F8FAFC;
+      --bs-surface: #FFFFFF;
+      --bs-surface-alt: #F1F5F9;
+      --bs-text: #0F172A;
+      --bs-muted: #475569;
+      --bs-border: #E2E8F0;
+      --bs-navy: #1E3A8A;
+      --bs-navy-dark: #0F172A;
+      --bs-gold: #F59E0B;
+      --bs-gold-soft: #FEF3C7;
+      --bs-blue-soft: #DBEAFE;
+      --bs-green-soft: #DCFCE7;
+      --bs-radius: 14px;
+      --bs-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+    }
+    html[data-theme="dark"] {
+      --bs-bg: #0B1120;
+      --bs-surface: #111827;
+      --bs-surface-alt: #1E293B;
+      --bs-text: #F8FAFC;
+      --bs-muted: #94A3B8;
+      --bs-border: #334155;
+      --bs-gold-soft: rgba(245, 158, 11, 0.16);
+      --bs-blue-soft: rgba(59, 130, 246, 0.16);
+      --bs-green-soft: rgba(34, 197, 94, 0.16);
+      --bs-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bs-bg);
+      color: var(--bs-text);
+      line-height: 1.65;
+    }
+    a { color: #2563EB; text-decoration: none; }
+    html[data-theme="dark"] a { color: #93C5FD; }
+    a:hover { text-decoration: underline; }
+    .bs-wrap { max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+
+    /* Top Utility & Nav */
+    .bs-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: var(--bs-surface);
+      border-bottom: 1px solid var(--bs-border);
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+    }
+    .bs-nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+    .bs-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--bs-text) !important;
+      text-decoration: none !important;
+    }
+    .bs-brand-accent { color: var(--bs-gold); }
+    .bs-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .bs-nav-links a {
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--bs-muted);
+      text-decoration: none;
+    }
+    .bs-nav-links a:hover { background: var(--bs-surface-alt); color: var(--bs-text); }
+    .bs-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .bs-theme-btn {
+      border: 1px solid var(--bs-border);
+      background: var(--bs-surface-alt);
+      color: var(--bs-text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Google Translate cleanup */
+    #bs_google_translate .goog-te-gadget-simple {
+      background: var(--bs-surface-alt) !important;
+      border: 1px solid var(--bs-border) !important;
+      border-radius: 8px !important;
+      padding: 4px 8px !important;
+      font-size: 13px !important;
+    }
+    #bs_google_translate .goog-te-gadget-simple span { color: var(--bs-text) !important; }
+
+    /* Hero Filter Section */
+    .bs-hero {
+      margin: 18px 0 22px;
+      padding: 26px 22px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 65%, #1D4ED8 100%);
+      color: #FFFFFF;
+      box-shadow: var(--bs-shadow);
+    }
+    .bs-hero h1 { margin: 0 0 8px; font-size: clamp(1.45rem, 3vw, 2.15rem); line-height: 1.25; }
+    .bs-hero p { margin: 0 0 16px; color: #E2E8F0; max-width: 720px; font-size: 0.98rem; }
+    .bs-search-form {
+      display: flex;
+      gap: 8px;
+      max-width: 580px;
+      margin-bottom: 16px;
+    }
+    .bs-search-form input {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 0;
+      font-size: 0.95rem;
+    }
+    .bs-search-form button {
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 0;
+      background: var(--bs-gold);
+      color: #0F172A;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .bs-pill-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+    .bs-pill {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF !important;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none !important;
+    }
+    .bs-pill:hover { background: var(--bs-gold); color: #0F172A !important; border-color: var(--bs-gold); }
+
+    /* Layout Grid */
+    .bs-main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 310px;
+      gap: 24px;
+      margin: 20px 0 36px;
+    }
+    @media (max-width: 900px) {
+      .bs-main-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Post Cards & Article View */
+    .bs-post-card {
+      background: var(--bs-surface);
+      border: 1px solid var(--bs-border);
+      border-radius: var(--bs-radius);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--bs-shadow);
+    }
+    .bs-post-title { margin: 0 0 8px; font-size: 1.38rem; line-height: 1.3; }
+    .bs-post-title a { color: var(--bs-text); }
+    .bs-post-meta { font-size: 0.84rem; color: var(--bs-muted); margin-bottom: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .bs-labels { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .bs-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bs-blue-soft);
+      color: #1E3A8A;
+    }
+    html[data-theme="dark"] .bs-label { color: #BFDBFE; }
+
+    /* Study Notes Blocks */
+    .bs-note-box {
+      background: var(--bs-surface-alt);
+      border-left: 4px solid var(--bs-navy);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 14px 0;
+    }
+    .bs-formula-box {
+      background: var(--bs-gold-soft);
+      border-left: 4px solid var(--bs-gold);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 14px 0;
+    }
+    .bs-tip-box {
+      background: var(--bs-green-soft);
+      border-left: 4px solid #16A34A;
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 14px 0;
+    }
+
+    /* Google Drive Resource Card */
+    .bs-drive-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--bs-surface-alt);
+      border: 1px solid var(--bs-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+    .bs-drive-info { display: flex; align-items: center; gap: 12px; }
+    .bs-drive-info h4 { margin: 0 0 2px; font-size: 1rem; }
+    .bs-drive-info p { margin: 0; font-size: 0.85rem; color: var(--bs-muted); }
+    .bs-badge {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #1E3A8A;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 0.78rem;
+    }
+    .bs-drive-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .bs-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none !important;
+    }
+    .bs-btn-primary { background: #1E3A8A; color: #FFFFFF !important; }
+    .bs-btn-gold { background: var(--bs-gold); color: #0F172A !important; }
+    .bs-btn-outline { background: var(--bs-surface); color: var(--bs-text) !important; border-color: var(--bs-border); }
+    .bs-btn-ghost { background: transparent; color: var(--bs-muted) !important; }
+
+    /* PDF Modal */
+    .bs-modal { display: none; position: fixed; inset: 0; z-index: 9999; }
+    .bs-modal.is-open { display: block; }
+    .bs-modal-backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.72); }
+    .bs-modal-dialog {
+      position: relative;
+      z-index: 2;
+      width: min(940px, 94vw);
+      height: 86vh;
+      margin: 6vh auto;
+      background: var(--bs-surface);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .bs-modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--bs-border);
+      gap: 10px;
+    }
+    .bs-modal-actions { display: flex; align-items: center; gap: 8px; }
+    .bs-modal-close {
+      background: transparent;
+      border: 0;
+      font-size: 1.6rem;
+      line-height: 1;
+      color: var(--bs-text);
+      cursor: pointer;
+    }
+    #bs-modal-frame { flex: 1; width: 100%; border: 0; }
+
+    /* Video embed responsive */
+    .bs-video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      margin: 14px 0;
+      background: #0F172A;
+    }
+    .bs-video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+    /* Sidebar & Footer */
+    .bs-sidebar .widget {
+      background: var(--bs-surface);
+      border: 1px solid var(--bs-border);
+      border-radius: var(--bs-radius);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--bs-shadow);
+    }
+    .bs-sidebar h2, .bs-sidebar h3 { margin: 0 0 10px; font-size: 1.05rem; }
+    .bs-breadcrumb {
+      font-size: 0.84rem;
+      color: var(--bs-muted);
+      margin-bottom: 10px;
+    }
+    .bs-table-wrap { overflow-x: auto; margin: 14px 0; }
+    .bs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .bs-table th, .bs-table td {
+      border: 1px solid var(--bs-border);
+      padding: 9px 12px;
+      text-align: left;
+    }
+    .bs-table th { background: var(--bs-surface-alt); font-weight: 700; }
+    .bs-qa-box {
+      border: 1px solid var(--bs-border);
+      background: var(--bs-surface-alt);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .bs-next-box {
+      margin-top: 22px;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px dashed var(--bs-border);
+      background: var(--bs-surface-alt);
+    }
+    .bs-footer {
+      border-top: 1px solid var(--bs-border);
+      background: var(--bs-surface);
+      padding: 26px 0;
+      margin-top: 32px;
+      font-size: 0.9rem;
+      color: var(--bs-muted);
+    }
+    .bs-footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .bs-pager { display: flex; justify-content: space-between; gap: 10px; margin: 18px 0; }
+  ]]></b:skin>
+</head>
+<body>
+  <header class='bs-header'>
+    <div class='bs-wrap'>
+      <div class='bs-nav-row'>
+        <a class='bs-brand notranslate' expr:href='data:blog.homepageUrl'>
+          <svg height='34' viewBox='0 0 512 512' width='34' xmlns='http://www.w3.org/2000/svg'>
+            <rect fill='#1E3A8A' height='512' rx='112' width='512'/>
+            <path d='M 76 332 Q 256 170 436 332' fill='none' stroke='#F59E0B' stroke-linecap='round' stroke-width='28'/>
+            <path d='M 106 346 Q 181 322 256 356 Q 331 322 406 346 L 406 394 Q 331 372 256 404 Q 181 372 106 394 Z' fill='#FFFFFF'/>
+            <path d='M 256 112 L 270 152 L 310 166 L 270 180 L 256 220 L 242 180 L 202 166 L 242 152 Z' fill='#FBBF24'/>
+          </svg>
+          <span>BoardSetu<span class='bs-brand-accent'>Hub</span></span>
+        </a>
+
+        <nav class='bs-nav-links'>
+          <a expr:href='data:blog.homepageUrl'>Home</a>
+          <a href='/search/label/Maharashtra-10'>MH Class 10</a>
+          <a href='/search/label/Maharashtra-12'>MH Class 12</a>
+          <a href='/search/label/CBSE'>CBSE 10 &amp; 12</a>
+          <a href='/search/label/PYQ'>PYQs</a>
+          <a href='/search/label/Books'>Books</a>
+          <a href='/search/label/Notes'>Easy Notes</a>
+        </nav>
+
+        <div class='bs-tools'>
+          <div id='bs_google_translate' title='Translate notes to Marathi, Hindi, or your medium'/>
+          <button class='bs-theme-btn' id='bs-theme-toggle' type='button'>Dark Mode</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class='bs-wrap'>
+    <b:if cond='data:view.isHomepage'>
+      <section class='bs-hero'>
+        <h1>Class 10 &amp; 12 Board Prep — Maharashtra Board &amp; CBSE</h1>
+        <p>Easy chapter notes (translate into Marathi, Hindi &amp; more), step-by-step Previous Year Questions (PYQs), and free official textbook PDFs via Google Drive.</p>
+        <form action='/search' class='bs-search-form' method='get'>
+          <input name='q' placeholder='Search chapter, subject, or PYQ (e.g. Quadratic, Light, Physics)...' type='search'/>
+          <button type='submit'>Search</button>
+        </form>
+        <div class='bs-pill-bar'>
+          <a class='bs-pill' href='/search/label/Maharashtra-10'>Maharashtra 10th (SSC)</a>
+          <a class='bs-pill' href='/search/label/Maharashtra-12'>Maharashtra 12th (HSC)</a>
+          <a class='bs-pill' href='/search/label/CBSE-10'>CBSE Class 10</a>
+          <a class='bs-pill' href='/search/label/CBSE-12'>CBSE Class 12</a>
+          <a class='bs-pill' href='/search/label/PYQ'>Last Year Papers</a>
+          <a class='bs-pill' href='/search/label/Books'>Textbooks PDF</a>
+        </div>
+      </section>
+    </b:if>
+
+    <div class='bs-main-grid'>
+      <div class='bs-content'>
+        <b:section id='main' maxwidgets='2' showaddelement='yes'>
+          <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+            <b:includable id='main'>
+              <b:if cond='data:posts.empty'>
+                <div class='bs-post-card'>
+                  <h2>Content Coming Soon!</h2>
+                  <p>Check back soon for Maharashtra Board &amp; CBSE Class 10/12 study notes, PYQs, and textbooks.</p>
+                </div>
+              </b:if>
+
+              <b:loop values='data:posts' var='post'>
+                <article class='bs-post-card'>
+                  <b:if cond='data:post.labels'>
+                    <div class='bs-labels'>
+                      <b:loop values='data:post.labels' var='label'>
+                        <a class='bs-label' expr:href='data:label.url'><data:label.name/></a>
+                      </b:loop>
+                    </div>
+                  </b:if>
+
+                  <h2 class='bs-post-title'>
+                    <a expr:href='data:post.url'><data:post.title/></a>
+                  </h2>
+
+                  <div class='bs-post-meta'>
+                    <span>Published: <data:post.date/></span>
+                  </div>
+
+                  <div class='post-body'>
+                    <b:if cond='data:view.isMultipleItems'>
+                      <p><data:post.snippets.long/></p>
+                      <a class='bs-btn bs-btn-primary' expr:href='data:post.url'>Read Full Notes &amp; Resources &#8594;</a>
+                    <b:else/>
+                      <b:if cond='data:view.isPost'>
+                        <div class='bs-breadcrumb'>
+                          <a expr:href='data:blog.homepageUrl'>Home</a> &#8250; <span><data:post.title/></span>
+                        </div>
+                      </b:if>
+                      <data:post.body/>
+                      <b:if cond='data:view.isPost'>
+                        <div class='bs-next-box'>
+                          <strong>Keep Studying on <span class='notranslate'>BoardSetuHub</span>:</strong>
+                          <div class='bs-drive-actions' style='margin-top:10px;'>
+                            <a class='bs-btn bs-btn-outline' href='/search/label/Maharashtra-10'>MH Class 10</a>
+                            <a class='bs-btn bs-btn-outline' href='/search/label/Maharashtra-12'>MH Class 12</a>
+                            <a class='bs-btn bs-btn-outline' href='/search/label/CBSE-10'>CBSE Class 10</a>
+                            <a class='bs-btn bs-btn-primary' href='/search/label/PYQ'>More Solved PYQs</a>
+                          </div>
+                        </div>
+                      </b:if>
+                    </b:if>
+                  </div>
+                </article>
+              </b:loop>
+
+              <div class='bs-pager'>
+                <b:if cond='data:newerPageUrl'>
+                  <a class='bs-btn bs-btn-outline' expr:href='data:newerPageUrl'>&#8592; Newer</a>
+                </b:if>
+                <b:if cond='data:olderPageUrl'>
+                  <a class='bs-btn bs-btn-outline' expr:href='data:olderPageUrl'>Older &#8594;</a>
+                </b:if>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+
+      <aside class='bs-sidebar'>
+        <div class='widget'>
+          <h3>Quick Study Medium</h3>
+          <p style='margin:0;font-size:0.9rem;color:var(--bs-muted);'>Use the <strong>Select Language</strong> menu at the top bar to read any note in <strong>Marathi, Hindi, Gujarati, Tamil, Bengali, Urdu</strong> and more.</p>
+        </div>
+        <b:section id='sidebar' preferred='yes' showaddelement='yes'>
+          <b:widget id='Label1' locked='false' title='Browse by Board &amp; Class' type='Label' version='2'/>
+        </b:section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class='bs-footer'>
+    <div class='bs-wrap' style='display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center;'>
+      <div><strong class='notranslate'>BoardSetuHub</strong> &#8212; Free Class 10 &amp; 12 Notes, PYQs &amp; Books for Maharashtra Board &amp; CBSE.</div>
+      <div class='bs-footer-links'>
+        <a href='/p/about-us.html'>About Us</a>
+        <a href='/p/contact-us.html'>Contact Us</a>
+        <a href='/p/privacy-policy.html'>Privacy Policy</a>
+        <a href='/p/disclaimer.html'>Disclaimer</a>
+        <a href='/sitemap.xml'>Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type='text/javascript'>
+    //<![CDATA[
+    (function () {
+      // Dark / Light Study Mode
+      var root = document.documentElement;
+      var savedTheme = localStorage.getItem("bs_theme");
+      if (savedTheme === "dark") root.setAttribute("data-theme", "dark");
+      var btn = document.getElementById("bs-theme-toggle");
+      function syncBtn() {
+        if (!btn) return;
+        btn.textContent = root.getAttribute("data-theme") === "dark" ? "Light Mode" : "Dark Mode";
+      }
+      syncBtn();
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+          if (next === "dark") root.setAttribute("data-theme", "dark");
+          else root.removeAttribute("data-theme");
+          localStorage.setItem("bs_theme", next);
+          syncBtn();
+        });
+      }
+
+      // Google Translate Init
+      window.googleTranslateElementInit = function () {
+        if (!window.google || !window.google.translate) return;
+        new window.google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,mr,hi,gu,ta,te,bn,kn,ml,pa,ur",
+            layout: window.google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false
+          },
+          "bs_google_translate"
+        );
+      };
+      var gt = document.createElement("script");
+      gt.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+      gt.async = true;
+      document.head.appendChild(gt);
+
+      // Google Drive Card Hydrator
+      function extractDriveId(input) {
+        if (!input) return "";
+        var str = String(input).trim();
+        if (/^[a-zA-Z0-9_-]{20,}$/.test(str)) return str;
+        var patterns = [/\/file\/d\/([a-zA-Z0-9_-]+)/, /\/d\/([a-zA-Z0-9_-]+)/, /[?&]id=([a-zA-Z0-9_-]+)/];
+        for (var i = 0; i < patterns.length; i++) {
+          var m = str.match(patterns[i]);
+          if (m && m[1]) return m[1];
+        }
+        return "";
+      }
+      function ensureModal() {
+        var existing = document.getElementById("bs-pdf-modal");
+        if (existing) return existing;
+        var modal = document.createElement("div");
+        modal.id = "bs-pdf-modal";
+        modal.className = "bs-modal";
+        modal.innerHTML =
+          '<div class="bs-modal-backdrop" data-close="1"></div>' +
+          '<div class="bs-modal-dialog">' +
+          '  <div class="bs-modal-head">' +
+          '    <strong id="bs-modal-title" class="notranslate">PDF Preview</strong>' +
+          '    <div class="bs-modal-actions">' +
+          '      <a id="bs-modal-dl" class="bs-btn bs-btn-gold" target="_blank" rel="noopener">Download PDF</a>' +
+          '      <button type="button" class="bs-modal-close" data-close="1">&times;</button>' +
+          '    </div>' +
+          '  </div>' +
+          '  <iframe id="bs-modal-frame" title="PDF Preview"></iframe>' +
+          '</div>';
+        modal.addEventListener("click", function (e) {
+          if (e.target && e.target.getAttribute("data-close") === "1") {
+            modal.classList.remove("is-open");
+            document.getElementById("bs-modal-frame").src = "about:blank";
+          }
+        });
+        document.body.appendChild(modal);
+        return modal;
+      }
+      function hydrateCards() {
+        var cards = document.querySelectorAll(".bs-drive-card");
+        for (var i = 0; i < cards.length; i++) {
+          var c = cards[i];
+          if (c.getAttribute("data-hydrated") === "1") continue;
+          c.setAttribute("data-hydrated", "1");
+          var officialUrl = c.getAttribute("data-official-url") || "";
+          var fid = extractDriveId(c.getAttribute("data-drive-id") || c.getAttribute("data-drive-url"));
+          var title = c.getAttribute("data-title") || "Study Material";
+          var meta = c.getAttribute("data-meta") || "Free Student Resource";
+          var badge = c.getAttribute("data-badge") || "OFFICIAL";
+          if (officialUrl) {
+            c.innerHTML =
+              '<div class="bs-drive-info">' +
+              '  <span class="bs-badge notranslate">' + badge + '</span>' +
+              '  <div><h4>' + title + '</h4><p>' + meta + '</p></div>' +
+              '</div>' +
+              '<div class="bs-drive-actions">' +
+              '  <a class="bs-btn bs-btn-primary" href="' + officialUrl + '" target="_blank" rel="noopener noreferrer">Open Official Portal &#8599;</a>' +
+              '</div>';
+            continue;
+          }
+          if (!fid) continue;
+          var pUrl = "https://drive.google.com/file/d/" + encodeURIComponent(fid) + "/preview";
+          var dUrl = "https://drive.google.com/uc?export=download&id=" + encodeURIComponent(fid);
+          c.innerHTML =
+            '<div class="bs-drive-info">' +
+            '  <span class="bs-badge notranslate">' + badge + '</span>' +
+            '  <div><h4>' + title + '</h4><p>' + meta + '</p></div>' +
+            '</div>' +
+            '<div class="bs-drive-actions">' +
+            '  <button type="button" class="bs-btn bs-btn-outline bs-preview-btn">Read Online</button>' +
+            '  <a class="bs-btn bs-btn-primary" href="' + dUrl + '" target="_blank" rel="noopener">Download PDF</a>' +
+            '  <a class="bs-btn bs-btn-ghost" href="' + pUrl + '" target="_blank" rel="noopener">Open Tab</a>' +
+            '</div>';
+          (function (btn, t, u) {
+            if (btn) btn.addEventListener("click", function () {
+              var m = ensureModal();
+              document.getElementById("bs-modal-title").textContent = t;
+              document.getElementById("bs-modal-frame").src = u;
+              document.getElementById("bs-modal-dl").href = dUrl;
+              m.classList.add("is-open");
+            });
+          })(c.querySelector(".bs-preview-btn"), title, pUrl);
+        }
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", hydrateCards);
+      else hydrateCards();
+    })();
+    //]]>
+  </script>
+</body>
+</html>

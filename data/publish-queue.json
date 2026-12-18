@@ -1,0 +1,233 @@
+{
+  "blog_id": "5973367647348195873",
+  "blog_url": "https://boardsetuhub.blogspot.com/",
+  "posts": [
+    {
+      "day": 9,
+      "slot": 1,
+      "status": "published",
+      "title": "Maharashtra SSC Class 10 Science Ch 4: Effects of Electric Current Notes, Fleming Rules & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day09_slot1_maharashtra-10.html",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-ssc-class-10-science-ch-4.html",
+      "blogger_post_id": "3950907228364030589",
+      "published_at": "2026-12-18T10:53:25.266792+00:00"
+    },
+    {
+      "day": 9,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Biology Ch 1: Reproduction in Lower and Higher Plants Notes & PYQs",
+      "labels": [
+        "Maharashtra-12",
+        "Notes",
+        "PYQ",
+        "Biology"
+      ],
+      "html_file": "content/queue/day09_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 10,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 History Ch 1 & 2: Historiography Important Questions & Answers",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "History"
+      ],
+      "html_file": "content/queue/day10_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 10,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 10 Maths: Quadratic Equations Discriminant, Word Problems & Solved PYQs",
+      "labels": [
+        "CBSE",
+        "CBSE-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day10_slot2_cbse-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 11,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Algebra Ch 3: Arithmetic Progression (AP) Formulas & Solved PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day11_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 11,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Chemistry Ch 2: Solutions Raoult's Law, Osmotic Pressure & PYQs",
+      "labels": [
+        "Maharashtra-12",
+        "Notes",
+        "PYQ",
+        "Chemistry"
+      ],
+      "html_file": "content/queue/day11_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 12,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Science Part 2 Ch 2: Life Processes in Living Organisms Notes & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day12_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 12,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 12 Maths: Matrices and Determinants Important 4-Mark & 5-Mark PYQs",
+      "labels": [
+        "CBSE",
+        "CBSE-12",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day12_slot2_cbse-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 13,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Geometry Ch 3: Circle Theorems, Tangent Secant & Solved PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day13_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 13,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Physics Ch 3: Kinetic Theory of Gases and Radiation Notes & PYQs",
+      "labels": [
+        "Maharashtra-12",
+        "Notes",
+        "PYQ",
+        "Physics"
+      ],
+      "html_file": "content/queue/day13_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 14,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Science Ch 6: Refraction of Light Notes, Laws & Numericals",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day14_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 14,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 10 Science: Light Reflection and Refraction Mirror & Lens Formula Numericals",
+      "labels": [
+        "CBSE",
+        "CBSE-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day14_slot2_cbse-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 15,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Last 5 Years Question Papers & Marking Scheme Guide",
+      "labels": [
+        "Maharashtra-10",
+        "PYQ",
+        "Books",
+        "Notes"
+      ],
+      "html_file": "content/queue/day15_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 15,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Science Last 5 Years Question Papers & Study Strategy",
+      "labels": [
+        "Maharashtra-12",
+        "PYQ",
+        "Books",
+        "Notes"
+      ],
+      "html_file": "content/queue/day15_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    }
+  ]
+}

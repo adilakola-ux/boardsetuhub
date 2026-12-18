@@ -1,0 +1,14 @@
+# Ignore secrets & local env
+.env
+
+# Ignore downloaded raw PDFs (stored on Google Drive instead)
+downloads/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# OS junk
+Thumbs.db
+.DS_Store

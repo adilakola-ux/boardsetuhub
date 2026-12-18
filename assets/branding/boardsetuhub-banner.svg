@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bannerBg)"/>
+  <!-- Subtle background circles -->
+  <circle cx="1640" cy="220" r="280" fill="#FFFFFF" opacity="0.04"/>
+  <circle cx="240" cy="920" r="320" fill="#F59E0B" opacity="0.06"/>
+  <!-- Safe-area centerpiece for YouTube & Blog Banner -->
+  <g transform="translate(220, 290)">
+    <!-- Mini icon -->
+    <rect x="0" y="0" width="168" height="168" rx="38" fill="#0F172A" stroke="#F59E0B" stroke-width="5"/>
+    <path d="M 28 112 Q 84 54 140 112" fill="none" stroke="url(#goldAccent)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 38 122 Q 61 112 84 126 Q 107 112 130 122 L 130 140 Q 107 132 84 144 Q 61 132 38 140 Z" fill="#FFFFFF"/>
+    <path d="M 84 30 L 89 45 L 104 50 L 89 55 L 84 70 L 79 55 L 64 50 L 79 45 Z" fill="#FBBF24"/>
+    <!-- Brand title -->
+    <text x="206" y="102" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="110" font-weight="800" fill="#FFFFFF">Board<tspan fill="#93C5FD">Setu</tspan><tspan fill="#FBBF24">Hub</tspan></text>
+    <text x="210" y="156" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="600" fill="#E2E8F0">Maharashtra Board (SSC / HSC) &amp; CBSE • Class 10th &amp; 12th</text>
+    <!-- Feature pills -->
+    <g transform="translate(0, 236)">
+      <rect x="0" y="0" width="280" height="68" rx="34" fill="#F59E0B"/>
+      <text x="140" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#0F172A">Easy Web Notes</text>
+      <rect x="308" y="0" width="320" height="68" rx="34" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+      <text x="468" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#FFFFFF">1-PYQ Daily Videos</text>
+      <rect x="656" y="0" width="310" height="68" rx="34" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+      <text x="811" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#FFFFFF">Free Books &amp; PDFs</text>
+      <rect x="994" y="0" width="370" height="68" rx="34" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+      <text x="1179" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" fill="#FFFFFF">Read in Your Medium</text>
+    </g>
+    <text x="0" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="500" fill="#93C5FD">boardsetuhub.blogspot.com  •  Translate Notes to Marathi, Hindi, English &amp; More</text>
+  </g>
+</svg>

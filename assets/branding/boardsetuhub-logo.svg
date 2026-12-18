@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="#FFFFFF"/>
+  <!-- Emblem badge -->
+  <rect x="36" y="34" width="272" height="272" rx="60" fill="url(#navyGrad)"/>
+  <path d="M 76 212 Q 172 126 268 212" fill="none" stroke="url(#amberGrad)" stroke-width="15" stroke-linecap="round"/>
+  <line x1="118" y1="178" x2="118" y2="224" stroke="#93C5FD" stroke-width="9" stroke-linecap="round"/>
+  <line x1="226" y1="178" x2="226" y2="224" stroke="#93C5FD" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 92 222 Q 132 208 172 228 Q 212 208 252 222 L 252 250 Q 212 238 172 256 Q 132 238 92 250 Z" fill="#FFFFFF"/>
+  <path d="M 172 82 L 180 105 L 203 113 L 180 121 L 172 144 L 164 121 L 141 113 L 164 105 Z" fill="url(#amberGrad)"/>
+  <!-- Wordmark -->
+  <text x="348" y="168" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#0F172A">Board<tspan fill="#1E3A8A">Setu</tspan><tspan fill="#F59E0B">Hub</tspan></text>
+  <text x="352" y="226" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#475569" letter-spacing="1">CLASS 10 &amp; 12 • MAHARASHTRA BOARD &amp; CBSE • NOTES, PYQS &amp; BOOKS</text>
+  <rect x="352" y="250" width="220" height="8" rx="4" fill="url(#amberGrad)"/>
+</svg>

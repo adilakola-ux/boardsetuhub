@@ -1,0 +1,44 @@
+{
+  "brand": "BoardSetuHub",
+  "drive_root_folder_id": "1NVnSbzlQZTdqnp51emfTl9fDz_Y7nRHA",
+  "folders": {
+    "Maharashtra_Board": {
+      "id": "1-W01Hmai47GmNRFy9eRII6Ffw3sJ-3Ue",
+      "Class_10": {
+        "id": "1JNuELW82xUMZkwdSYy5co_2fnDAF3Pzs",
+        "Books": "1_Ck19CTkXApUkG3N37Tl_oP-wq60ySbc",
+        "PYQs": "1074NPN3LzCJCQaNz1NyE_WT3oMPbzmuF",
+        "Notes": "1d3PoIUWHKlCSNzdbvJASGQ_llK6HAi54"
+      },
+      "Class_12": {
+        "id": "1mXhoNo_4hPg7KfM26fdklH7JmFdIYoCU",
+        "Books": "1SfA5Nv4LJhwcuLAVnL6t1yzPW1X7ovHr",
+        "PYQs": "1l0tcn4KlSQBPnmu2jr689cfmLsBzXjR-",
+        "Notes": "1E9Feaa0es3h38RMIDHpg7cYl7eS_bDRt"
+      }
+    },
+    "CBSE": {
+      "id": "1jq67fyNl25qmV2mznUqMZnkqIjFFxd-E",
+      "Class_10": {
+        "id": "1tQSc6ntvSlDgCZv2jDfB6tLgfsxpFJvM",
+        "Books": "1t399CBTFgHenajfnqBIJJh1BiJZpo8AP"
+      },
+      "Class_12": { "id": "1wPmGMrwQ207VQXkrP7BnHgWd3aAaZnOj" }
+    },
+    "Branding": {
+      "id": "1REZOTWXsrlmyxCtQncjbjd_isSUTOfZh"
+    }
+  },
+  "pdfs": {
+    "ncert_10_science_ch01": "1FB_p2ST6XFahhS3jLj4KrKOW-MQWkYza",
+    "ncert_10_maths_ch01": "1h1w3yacJQXdfz0D9zWNXFNms4ZjBe7rT"
+  },
+  "branding_files": {
+    "logo_jpg": "1nCSrE9fHA07FcsSxMpVNB4w3vOCvlK9v",
+    "icon_jpg": "1aW-FUHnqZg6LzjPQa6AD6Hwv0a4mVGoY",
+    "banner_jpg": "1Rwf3Nf1QquYidLICFQYwnLyAVsmOnKsT",
+    "poster_jpg": "18tRT-pZWAgt1eACKJ6-XjSuAdXdmgqi_",
+    "voice_sample_hinglish_mp3": "1OdxWpYky-eDYCkiabW_25aOw7rtmNAqz",
+    "voice_sample_english_mp3": "1uguFqttT_j7bSkC8vmsdB-7hf8rYweI_"
+  }
+}
