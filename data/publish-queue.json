@@ -53,7 +53,7 @@
     {
       "day": 10,
       "slot": 2,
-      "status": "pending",
+      "status": "published",
       "title": "CBSE Class 10 Maths: Quadratic Equations Discriminant, Word Problems & Solved PYQs",
       "labels": [
         "CBSE",
@@ -63,9 +63,9 @@
         "Maths"
       ],
       "html_file": "content/queue/day10_slot2_cbse-10.html",
-      "published_url": "",
-      "blogger_post_id": "",
-      "published_at": ""
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-class-10-maths-quadratic-equations.html",
+      "blogger_post_id": "7865958884348915862",
+      "published_at": "2026-12-19T17:13:36.435000+00:00"
     },
     {
       "day": 11,
