@@ -1,5 +1,13 @@
-# Ignore secrets & local env
+# Ignore secrets, tokens & local env
 .env
+.env.*
+!.env.example
+*.token.json
+client_secret*.json
+credentials*.json
+*service_account*.json
+*.pem
+*.key
 
 # Ignore downloaded raw PDFs (stored on Google Drive instead)
 downloads/
