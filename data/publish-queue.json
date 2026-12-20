@@ -228,6 +228,169 @@
       "published_url": "",
       "blogger_post_id": "",
       "published_at": ""
+    },
+    {
+      "day": 16,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Science Ch 5: Heat — Latent Heat, Regelation, Specific Heat & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day16_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 16,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Physics Ch 4: Thermodynamics Notes, Laws, PV Diagrams & PYQs",
+      "labels": [
+        "Maharashtra-12",
+        "Notes",
+        "PYQ",
+        "Physics"
+      ],
+      "html_file": "content/queue/day16_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 17,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Algebra Ch 5: Probability Easy Notes, Sample Space, Formulas & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day17_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 17,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 10 Science Ch 3: Metals and Non-Metals Easy Notes, Reactivity Series & PYQs",
+      "labels": [
+        "CBSE",
+        "CBSE-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day17_slot2_cbse-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 18,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Geometry Ch 5: Coordinate Geometry Distance, Section, Midpoint & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day18_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 18,
+      "slot": 2,
+      "status": "pending",
+      "title": "Maharashtra HSC Class 12 Chemistry Ch 3: Ionic Equilibria pH, pOH, Buffer & Solved PYQs",
+      "labels": [
+        "Maharashtra-12",
+        "Notes",
+        "PYQ",
+        "Chemistry"
+      ],
+      "html_file": "content/queue/day18_slot2_maharashtra-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 19,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Science Part 2 Ch 3: Life Processes Part 2 Reproduction Notes & PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Science"
+      ],
+      "html_file": "content/queue/day19_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 19,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 12 Physics Ch 2: Electrostatic Potential and Capacitance Notes, Formulas & PYQs",
+      "labels": [
+        "CBSE",
+        "CBSE-12",
+        "Notes",
+        "PYQ",
+        "Physics"
+      ],
+      "html_file": "content/queue/day19_slot2_cbse-12.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 20,
+      "slot": 1,
+      "status": "pending",
+      "title": "Maharashtra SSC Class 10 Geometry Ch 6: Trigonometry Identities, Table & Solved Board PYQs",
+      "labels": [
+        "Maharashtra-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day20_slot1_maharashtra-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
+    },
+    {
+      "day": 20,
+      "slot": 2,
+      "status": "pending",
+      "title": "CBSE Class 10 Maths Ch 8: Introduction to Trigonometry Ratios, Identities & Solved PYQs",
+      "labels": [
+        "CBSE",
+        "CBSE-10",
+        "Notes",
+        "PYQ",
+        "Maths"
+      ],
+      "html_file": "content/queue/day20_slot2_cbse-10.html",
+      "published_url": "",
+      "blogger_post_id": "",
+      "published_at": ""
     }
   ]
 }
