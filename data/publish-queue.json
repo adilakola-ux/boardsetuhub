@@ -118,7 +118,7 @@
     {
       "day": 12,
       "slot": 2,
-      "status": "pending",
+      "status": "published",
       "title": "CBSE Class 12 Maths: Matrices and Determinants Important 4-Mark & 5-Mark PYQs",
       "labels": [
         "CBSE",
@@ -128,9 +128,9 @@
         "Maths"
       ],
       "html_file": "content/queue/day12_slot2_cbse-12.html",
-      "published_url": "",
-      "blogger_post_id": "",
-      "published_at": ""
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-class-12-maths-matrices-and.html",
+      "blogger_post_id": "633629326586894048",
+      "published_at": "2026-12-21T21:12:18.015631+00:00"
     },
     {
       "day": 13,
