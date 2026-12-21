@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:03:55.432625+00:00",
+  "updated_at": "2026-12-21T12:39:46.668848+00:00",
   "items": {
     "28120096a68b2b11": {
       "board": "CBSE",
@@ -44,6 +44,28 @@
       "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-exam-alert-06-nov-2026-result-of.html",
       "status": "published",
       "published_at": "2026-12-20T18:03:55.432609+00:00"
+    },
+    "2038b7fe30772152": {
+      "board": "CBSE",
+      "category": "Exam Guidelines",
+      "raw_title": "Strict Compliance with Attendance requirements under the CBSE Examination Bye-Laws For Board Examinations 2026–2027 – Reg.",
+      "seo_title": "CBSE Exam Alert (10 Dec 2026): Strict Compliance with Attendance requirements under the CBSE Examination… – Direct PDF",
+      "official_url": "https://www.cbse.gov.in/cbsenew/documents/Strict_Compliance_attendance_10122026.pdf",
+      "blogger_post_id": "7271968859003676891",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-exam-alert-10-dec-2026-strict.html",
+      "status": "published",
+      "published_at": "2026-12-21T12:39:46.217189+00:00"
+    },
+    "72d8b4a3fac137d3": {
+      "board": "CBSE",
+      "category": "Exam Guidelines",
+      "raw_title": "CCTV Surveillance requirements for CTET examination centres - December 2026",
+      "seo_title": "CBSE Exam Alert (28 Nov 2026): CCTV Surveillance requirements for CTET examination centres - December 2026 – Direct PDF",
+      "official_url": "https://www.cbse.gov.in/cbsenew/documents/CCTV_Surveillance_Requirement_CTET_December_28112026.pdf",
+      "blogger_post_id": "5713252198860988415",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-exam-alert-28-nov-2026-cctv.html",
+      "status": "published",
+      "published_at": "2026-12-21T12:39:46.668805+00:00"
     }
   }
 }
