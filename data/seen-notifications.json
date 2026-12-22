@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:26:58.022718+00:00",
+  "updated_at": "2026-12-22T20:06:13.467443+00:00",
   "items": {
     "28120096a68b2b11": {
       "board": "CBSE",
@@ -110,6 +110,28 @@
       "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-official-notice-17-nov-2026_01246978872.html",
       "status": "published",
       "published_at": "2026-12-22T12:26:58.022696+00:00"
+    },
+    "6e890d4727993716": {
+      "board": "Maharashtra Board",
+      "category": "Teacher / Staff Notice",
+      "raw_title": "शिक्षकांनी कोर्स करणेबाबत परिपत्रक",
+      "seo_title": "Maharashtra Board Teacher/Staff Notice (22 Dec 2026): शिक्षकांनी कोर्स करणेबाबत परिपत्रक – Direct PDF",
+      "official_url": "https://www.maa.ac.in/documents/forteachers.pdf",
+      "blogger_post_id": "3959333458802976973",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-teacherstaff-notice.html",
+      "status": "published",
+      "published_at": "2026-12-22T20:06:12.868271+00:00"
+    },
+    "3893e06e90d72f52": {
+      "board": "CBSE",
+      "category": "Registration / Portal",
+      "raw_title": "Providing OSM Evaluation Data on IPS Spot Evaluation Portal 2026 and Enabling CNSs to Complete and Freeze IPS Data for Processing of Release of Payments",
+      "seo_title": "CBSE Official Notice (13 Nov 2026): Providing OSM Evaluation Data on IPS Spot Evaluation Portal 2026 and Enabling… – Direct PDF",
+      "official_url": "https://www.cbse.gov.in/cbsenew/documents/IPS_Spot_Evalu_2526_13112026.pdf",
+      "blogger_post_id": "7771194862438700583",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-official-notice-13-nov-2026.html",
+      "status": "published",
+      "published_at": "2026-12-22T20:06:13.467423+00:00"
     }
   }
 }
