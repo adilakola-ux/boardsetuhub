@@ -88,6 +88,35 @@ PRIORITY_KEYWORDS = [
     "परीक्षा",
     "विद्यार्थी",
     "सेतू",
+    "scholarship",
+    "शिष्यवृत्ती",
+    "scheme",
+    "योजना",
+    "mahadbt",
+    "nsp",
+    "nmms",
+    "ebc",
+    "last date",
+    "deadline",
+    "extended",
+    "rule",
+    "act",
+    "gr ",
+    "शासन निर्णय",
+    "admission",
+    "mht-cet",
+    "cet",
+    "cap round",
+    "pavitra",
+    "shalarth",
+    "udise",
+    "saral",
+    "samagra",
+    "pm poshan",
+    "diksha",
+    "nishtha",
+    "rte",
+    "meps",
 ]
 
 
@@ -138,7 +167,13 @@ def extract_date_from_url(url: str) -> str:
 def classify_notice(title: str, board: str) -> tuple[str, list[str], int]:
     """Return (category, audience_list, priority_score)."""
     low = title.lower()
-    if any(k in low for k in ["date sheet", "datesheet", "timetable", "time table", "वेळापत्रक"]):
+    if any(k in low for k in ["scholarship", "शिष्यवृत्ती", "mahadbt", "nsp", "nmms", "pm-usp", "pm yasasvi", "ebc", "single girl child"]):
+        category = "Scholarship / Scheme"
+    elif any(k in low for k in ["शासन निर्णय", "gr ", "government resolution", "act ", "rules", "amendment", "rte ", "meps"]):
+        category = "GR / Rules / Acts"
+    elif any(k in low for k in ["mht-cet", "cet", "cap round", "admission", "counselling", "polytechnic", "iti", "jee", "neet", "cuet"]):
+        category = "Career / Admission Alert"
+    elif any(k in low for k in ["date sheet", "datesheet", "timetable", "time table", "वेळापत्रक"]):
         category = "Timetable / Datesheet"
     elif any(k in low for k in ["practical", "attendance", "sop", "examination", "exam", "admit card", "hall ticket", "cwsn", "परीक्षा"]):
         category = "Exam Guidelines"
@@ -148,8 +183,10 @@ def classify_notice(title: str, board: str) -> tuple[str, list[str], int]:
         category = "Press Release"
     elif any(k in low for k in ["quiz", "olympiad", "challenge", "competition", "festival", "workshop", "campaign", "स्पर्धा"]):
         category = "Student Activity / Notice"
-    elif any(k in low for k in ["teacher", "staff", "ctet", "mentor", "mitra", "शिक्षक", "कर्मचारी"]):
+    elif any(k in low for k in ["teacher", "staff", "ctet", "tet", "tait", "pavitra", "shalarth", "mentor", "mitra", "शिक्षक", "कर्मचारी"]):
         category = "Teacher / Staff Notice"
+    elif any(k in low for k in ["udise", "saral", "samagra", "pm poshan", "mid-day", "school", "principal"]):
+        category = "School / Compliance"
     else:
         category = "Circular / Official Letter"
 
@@ -529,6 +566,95 @@ def publish_to_blogger(blog_id: str, token: str, title: str, content_html: str, 
     return resp.json()
 
 
+def scrape_generic_portal(
+    base_url: str,
+    board: str,
+    authority: str,
+    source_key: str,
+    keywords: list[str],
+    limit: int = 8,
+) -> list[dict]:
+    """Best-effort scraper for government education, GR, scholarship, and CET portals."""
+    page = fetch_html(base_url)
+    soup = BeautifulSoup(page, "html.parser")
+    items: list[dict] = []
+    seen_urls: set[str] = set()
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:")):
+            continue
+        title = norm_text(a.get_text())
+        if len(title) < 22 or any(sk in title.lower() for sk in SKIP_KEYWORDS):
+            continue
+        hay = (title + " " + href).lower()
+        if not any(kw in hay for kw in keywords):
+            continue
+        if not (href.lower().endswith(".pdf") or any(t in hay for t in ["notice", "circular", "guideline", "scholarship", "scheme", "schedule", "cet", "gr", "notification"])):
+            continue
+        full_url = safe_url(base_url, href)
+        if full_url in seen_urls:
+            continue
+        seen_urls.add(full_url)
+        items.append(
+            {
+                "board": board,
+                "authority": authority,
+                "portal_url": base_url,
+                "raw_title": title,
+                "official_url": full_url,
+                "issue_date": extract_date_from_url(full_url),
+                "source_key": source_key,
+            }
+        )
+        if len(items) >= limit:
+            break
+    return items
+
+
+def scrape_maha_education(limit: int = 8) -> list[dict]:
+    return scrape_generic_portal(
+        "https://education.maharashtra.gov.in/",
+        "Maharashtra Board",
+        "School Education & Sports Dept., Maharashtra",
+        "maha_education",
+        ["gr", "rule", "act", "scheme", "scholarship", "teacher", "school", "rte", "meps", "pavitra", "shalarth", "शासन निर्णय", "परिपत्रक", "शिक्षक", "शाळा", "शिष्यवृत्ती"],
+        limit=limit,
+    )
+
+
+def scrape_nsp_portal(limit: int = 8) -> list[dict]:
+    return scrape_generic_portal(
+        "https://scholarships.gov.in/",
+        "Central / All Boards",
+        "National Scholarship Portal (NSP)",
+        "nsp_portal",
+        ["scholarship", "pm-usp", "nmms", "yasasvi", "guideline", "last date", "date", "otr", "extension", "notice", "2026", "2027"],
+        limit=limit,
+    )
+
+
+def scrape_mahadbt_portal(limit: int = 6) -> list[dict]:
+    return scrape_generic_portal(
+        "https://mahadbt2.maharashtra.gov.in/",
+        "Maharashtra Board",
+        "MahaDBT 2.0 Scholarship Portal",
+        "mahadbt_portal",
+        ["scholarship", "scheme", "post matric", "ebc", "last date", "notice", "guideline", "2026", "2027", "शिष्यवृत्ती"],
+        limit=limit,
+    )
+
+
+def scrape_cet_cell(limit: int = 8) -> list[dict]:
+    return scrape_generic_portal(
+        "https://cetcell.mahacet.org/",
+        "Maharashtra Board",
+        "State CET Cell Maharashtra",
+        "cet_cell_maha",
+        ["mht-cet", "cet", "schedule", "notice", "registration", "cap", "admission", "extension", "2026", "2027", "syllabus"],
+        limit=limit,
+    )
+
+
 def collect_candidates() -> list[dict]:
     candidates: list[dict] = []
     for name, fn in [
@@ -536,6 +662,10 @@ def collect_candidates() -> list[dict]:
         ("cbse_main", scrape_cbse_main),
         ("cbse_academic", scrape_cbse_academic),
         ("scert_maha", scrape_scert_maharashtra),
+        ("maha_education", scrape_maha_education),
+        ("nsp_portal", scrape_nsp_portal),
+        ("mahadbt_portal", scrape_mahadbt_portal),
+        ("cet_cell_maha", scrape_cet_cell),
     ]:
         try:
             fetched = fn()
@@ -612,6 +742,17 @@ def main() -> int:
             item["category"],
             "Official Updates",
         ]
+        if item["category"] == "Scholarship / Scheme":
+            labels.extend(["Scholarships", "Students"])
+        elif item["category"] == "Career / Admission Alert":
+            labels.extend(["Careers", "Students"])
+        elif item["category"] == "Teacher / Staff Notice":
+            labels.append("Teachers")
+        elif item["category"] == "School / Compliance":
+            labels.append("Schools")
+        elif item["category"] == "GR / Rules / Acts":
+            labels.extend(["Teachers", "Schools", "Students"])
+        labels = list(dict.fromkeys(labels))
         res = publish_to_blogger(blog_id, token, seo_title, html_body, labels)
         seen_items[item["nid"]] = {
             "board": item["board"],

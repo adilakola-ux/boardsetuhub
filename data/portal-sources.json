@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-25",
+  "description": "Master registry of official portals monitored or linked by BoardSetuHub for students, teachers, schools, GRs, rules, acts, schemes, scholarships, and career/exam admissions.",
+  "auto_scrape_sources": [
+    {
+      "key": "cbse_main",
+      "name": "CBSE Main Portal",
+      "board": "CBSE",
+      "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+      "topics": ["exams", "timetables", "scholarships", "schools", "teachers", "circulars"],
+      "mode": "static_html_pdf"
+    },
+    {
+      "key": "cbse_academic",
+      "name": "CBSE Academic Unit",
+      "board": "CBSE",
+      "url": "https://cbseacademic.nic.in/circulars.html",
+      "topics": ["syllabus", "sqp", "teacher_training", "circulars"],
+      "mode": "static_html_pdf"
+    },
+    {
+      "key": "scert_maha",
+      "name": "SCERT Maharashtra (maa.ac.in)",
+      "board": "Maharashtra Board",
+      "url": "https://www.maa.ac.in/",
+      "topics": ["curriculum", "question_banks", "teachers", "bridge_course", "circulars"],
+      "mode": "static_html_pdf"
+    },
+    {
+      "key": "maha_education",
+      "name": "Maharashtra School Education & Sports Dept.",
+      "board": "Maharashtra Board",
+      "url": "https://education.maharashtra.gov.in/",
+      "topics": ["rules", "acts", "gr", "schemes", "schools", "teachers"],
+      "mode": "best_effort_html"
+    },
+    {
+      "key": "nsp_portal",
+      "name": "National Scholarship Portal (NSP)",
+      "board": "Central / All Boards",
+      "url": "https://scholarships.gov.in/",
+      "topics": ["scholarships", "pm_usp", "nmms", "last_dates"],
+      "mode": "best_effort_html"
+    },
+    {
+      "key": "mahadbt_portal",
+      "name": "MahaDBT 2.0 Scholarship Portal",
+      "board": "Maharashtra Board",
+      "url": "https://mahadbt2.maharashtra.gov.in/",
+      "topics": ["scholarships", "schemes", "ebc", "last_dates"],
+      "mode": "best_effort_html"
+    },
+    {
+      "key": "cet_cell_maha",
+      "name": "State CET Cell Maharashtra",
+      "board": "Maharashtra Board",
+      "url": "https://cetcell.mahacet.org/",
+      "topics": ["careers", "mht_cet", "admissions", "last_dates"],
+      "mode": "best_effort_html"
+    }
+  ],
+  "reference_portals": [
+    {
+      "name": "Maharashtra GR Portal",
+      "url": "https://gr.maharashtra.gov.in/",
+      "audience": ["Students", "Teachers", "Schools"],
+      "category": "GR / Rules / Acts",
+      "note": "Official daily Government Resolutions (searchable by department & date; JS-rendered)."
+    },
+    {
+      "name": "MSBSHSE Pune (Official Board)",
+      "url": "https://mahahsscboard.in/",
+      "audience": ["Students", "Teachers", "Schools"],
+      "category": "Exams / Circulars / Timetables",
+      "note": "SPA portal; important notices queued via data/manual-notifications.json."
+    },
+    {
+      "name": "Pavitra Portal (Teacher Recruitment)",
+      "url": "https://edustaff.maharashtra.gov.in/",
+      "audience": ["Teachers", "Schools"],
+      "category": "Recruitment / TAIT / Merit",
+      "note": "Centralized teacher recruitment portal for ZP, Municipal, and aided schools."
+    },
+    {
+      "name": "UDISE+ Portal",
+      "url": "https://udiseplus.gov.in/",
+      "audience": ["Schools", "Teachers"],
+      "category": "School Data / Compliance",
+      "note": "Annual school infrastructure, enrollment, and teacher profile portal."
+    },
+    {
+      "name": "DIKSHA Platform",
+      "url": "https://diksha.gov.in/",
+      "audience": ["Students", "Teachers"],
+      "category": "Training / e-Content",
+      "note": "NISHTHA modules, QR-coded textbook content, and teacher training."
+    },
+    {
+      "name": "Samagra Shiksha Maharashtra",
+      "url": "https://samagrashiksha.gov.in/",
+      "audience": ["Schools", "Teachers", "Students"],
+      "category": "Schemes / Grants",
+      "note": "Integrated funding scheme for school infrastructure, CWSN, textbooks & uniforms."
+    },
+    {
+      "name": "PM POSHAN (Mid-Day Meal)",
+      "url": "https://pmposhan.education.gov.in/",
+      "audience": ["Schools", "Students"],
+      "category": "Nutrition Scheme",
+      "note": "Hot cooked meal guidelines for Classes 1 to 8 in government and aided schools."
+    },
+    {
+      "name": "eBalbharati Textbooks",
+      "url": "https://books.ebalbharati.in/",
+      "audience": ["Students", "Teachers"],
+      "category": "Textbooks",
+      "note": "Official Maharashtra State Board textbooks in all mediums."
+    },
+    {
+      "name": "NCERT Official Textbooks",
+      "url": "https://ncert.nic.in/textbook.php",
+      "audience": ["Students", "Teachers"],
+      "category": "Textbooks",
+      "note": "Official CBSE / NCERT textbooks for Classes 1 to 12."
+    },
+    {
+      "name": "MSBTE Polytechnic & Diploma",
+      "url": "https://msbte.org.in/",
+      "audience": ["Students"],
+      "category": "After 10th Careers",
+      "note": "Maharashtra State Board of Technical Education (3-year engineering diplomas)."
+    },
+    {
+      "name": "DVET Maharashtra ITI Admissions",
+      "url": "https://admission.dvet.gov.in/",
+      "audience": ["Students"],
+      "category": "After 10th Careers",
+      "note": "Official ITI vocational trade admissions portal."
+    },
+    {
+      "name": "CUET UG (NTA)",
+      "url": "https://cuet.nta.nic.in/",
+      "audience": ["Students"],
+      "category": "After 12th Careers",
+      "note": "Common University Entrance Test for Central & participating universities."
+    },
+    {
+      "name": "JEE Main (NTA)",
+      "url": "https://jeemain.nta.nic.in/",
+      "audience": ["Students"],
+      "category": "After 12th Careers",
+      "note": "Engineering entrance for NITs, IIITs, and JEE Advanced qualification."
+    },
+    {
+      "name": "NEET UG (NTA)",
+      "url": "https://neet.nta.nic.in/",
+      "audience": ["Students"],
+      "category": "After 12th Careers",
+      "note": "National medical, dental, AYUSH, and allied health entrance exam."
+    },
+    {
+      "name": "UPSC NDA",
+      "url": "https://upsc.gov.in/",
+      "audience": ["Students"],
+      "category": "Defence Careers",
+      "note": "Officer entry to Army, Navy, and Air Force after Class 12."
+    },
+    {
+      "name": "ICAI Chartered Accountancy",
+      "url": "https://www.icai.org/",
+      "audience": ["Students"],
+      "category": "Commerce Careers",
+      "note": "CA Foundation registration, syllabus, and exam updates."
+    }
+  ]
+}
