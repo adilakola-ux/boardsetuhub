@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:38:17.365211+00:00",
+  "updated_at": "2026-12-27T18:40:17.599824+00:00",
   "items": {
     "28120096a68b2b11": {
       "board": "CBSE",
@@ -308,6 +308,28 @@
       "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-update-27-dec-2026.html",
       "status": "published",
       "published_at": "2026-12-27T11:38:17.365192+00:00"
+    },
+    "c521ebe32f4fa4de": {
+      "board": "Maharashtra Board",
+      "category": "Teacher / Staff Notice",
+      "raw_title": "राज्यस्तर आयडॉल शिक्षक",
+      "seo_title": "Maharashtra Board Teacher/Staff Notice (27 Dec 2026): राज्यस्तर आयडॉल शिक्षक – Direct PDF",
+      "official_url": "https://www.maa.ac.in/documents/rajya_shikshak.pdf",
+      "blogger_post_id": "8465299156452283909",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-teacherstaff-notice_01884176807.html",
+      "status": "published",
+      "published_at": "2026-12-27T18:40:17.260150+00:00"
+    },
+    "34f2c3d89c4433fe": {
+      "board": "Maharashtra Board",
+      "category": "Teacher / Staff Notice",
+      "raw_title": "जिल्हास्तर आयडॉल शिक्षक",
+      "seo_title": "Maharashtra Board Teacher/Staff Notice (27 Dec 2026): जिल्हास्तर आयडॉल शिक्षक – Direct PDF",
+      "official_url": "https://www.maa.ac.in/documents/jilha_shikshak.pdf",
+      "blogger_post_id": "8798173468883946643",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-teacherstaff-notice_01839277209.html",
+      "status": "published",
+      "published_at": "2026-12-27T18:40:17.599807+00:00"
     }
   }
 }
