@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:36:24.492034+00:00",
+  "updated_at": "2026-12-30T20:30:52.022044+00:00",
   "items": {
     "28120096a68b2b11": {
       "board": "CBSE",
@@ -440,6 +440,28 @@
       "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-update-30-dec-2026.html",
       "status": "published",
       "published_at": "2026-12-30T12:36:24.492015+00:00"
+    },
+    "afdbae414b1ce636": {
+      "board": "Maharashtra Board",
+      "category": "Circular / Official Letter",
+      "raw_title": "Organizational Structure",
+      "seo_title": "Maharashtra Board Update (30 Dec 2026): Organizational Structure – Direct PDF",
+      "official_url": "https://cetcell.mahacet.org/organizational-structure/",
+      "blogger_post_id": "7311860732057951751",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-update-30-dec-2026_01822695142.html",
+      "status": "published",
+      "published_at": "2026-12-30T20:30:50.759292+00:00"
+    },
+    "77c61fd0758a0770": {
+      "board": "Maharashtra Board",
+      "category": "Circular / Official Letter",
+      "raw_title": "How To Create DigiLocker Account",
+      "seo_title": "Maharashtra Board Update (30 Dec 2026): How To Create DigiLocker Account – Direct PDF",
+      "official_url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/User_manual_Digilocker.pdf",
+      "blogger_post_id": "8129277971041580431",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-update-30-dec-2026_01092731155.html",
+      "status": "published",
+      "published_at": "2026-12-30T20:30:52.022029+00:00"
     }
   }
 }
