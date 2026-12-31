@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:54:53.585000+00:00",
+  "updated_at": "2026-12-31T20:45:29.853655+00:00",
   "items": {
     "28120096a68b2b11": {
       "board": "CBSE",
@@ -484,6 +484,28 @@
       "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-update-01-dec-2026-display-of-ncb.html",
       "status": "published",
       "published_at": "2026-12-31T12:54:53.584977+00:00"
+    },
+    "b4008f7395739fd5": {
+      "board": "Maharashtra Board",
+      "category": "GR / Rules / Acts",
+      "raw_title": "Government Resolutions",
+      "seo_title": "Maharashtra Board Update (31 Dec 2026): Government Resolutions – Direct PDF",
+      "official_url": "https://cetcell.mahacet.org/government-resolutions/",
+      "blogger_post_id": "6977195953092443282",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/maharashtra-board-update-31-dec-2026.html",
+      "status": "published",
+      "published_at": "2026-12-31T20:45:28.299972+00:00"
+    },
+    "d1d0145c7c88618c": {
+      "board": "CBSE",
+      "category": "Student Activity / Notice",
+      "raw_title": "Provisions For Students Participating In National/International Sports Events And International Olympiads – Reg.",
+      "seo_title": "CBSE Update (10 Dec 2026): Provisions For Students Participating In National/International Sports Events… – Direct PDF",
+      "official_url": "https://www.cbse.gov.in/cbsenew/documents/Provisions_students_participating_10122026.pdf",
+      "blogger_post_id": "1603784216155858766",
+      "published_url": "https://boardsetuhub.blogspot.com/2026/12/cbse-update-10-dec-2026-provisions-for.html",
+      "status": "published",
+      "published_at": "2026-12-31T20:45:29.853640+00:00"
     }
   }
 }
